@@ -1,0 +1,48 @@
+AS9100 Rev D|Quality management system|Company|Aerospace quality system based on ISO 9001. Certificates stay valid for now
+IA9100:2026|Quality management system|Company|Successor of AS9100, published 18 December 2026. The transition plan is expected in 2027
+AS9102|First article inspection|Manufacture|Three forms: part, materials and processes, characteristics
+AS9145|APQP and PPAP|Manufacture|Product quality planning in five phases, used by large aerospace customers
+AS9146|FOD prevention|Manufacture|Program against foreign object debris
+AS9103|Key characteristics|Manufacture|Control variation of important dimensions
+Nadcap|Special process accreditation|Manufacture|Industry approval for heat treatment, plating, NDT, welding and others
+IPC-A-610|Acceptance of electronic assemblies|Electronics|Pictures of good and bad joints. Class 3 is for high reliability
+J-STD-001|Soldering requirements|Electronics|Process and materials. There is a space addendum
+IPC-6012|Rigid printed boards|Electronics|Qualification and performance of bare boards
+IPC/WHMA-A-620|Cable and harness assemblies|Electronics|Acceptance of crimps, harness and shields
+ISRO-PAX-300|Workmanship for electronic packages|Electronics|ISRO workmanship standard. Ask the centre for the current issue
+ANSI/ESD S20.20|ESD control program|Electronics|Protection against electrostatic discharge
+AS5553|Counterfeit electronic parts|Supply|How to avoid, find and handle counterfeit electronic parts
+AS6174|Counterfeit material|Supply|The same for material and mechanical parts
+MIL-STD-810H|Environmental test methods|Test|Temperature, vibration, shock, humidity, salt fog and more. Must be tailored. Change 1 is from 2022
+MIL-STD-461H|EMI requirements and tests|Test|Released 17 April 2026, replaces revision G for new programs. Old contracts can name G, F or E
+MIL-STD-704F|Aircraft electric power|Design|Voltage limits and interruptions of 28 V DC and 115 V AC
+JSS 55555|Environmental tests for service electronics|Test|Indian joint services specification. Ask for the issue that your contract uses
+DO-160G|Environmental tests, civil airborne|Test|Categories for temperature, vibration, power, lightning, EMI
+ECSS-E-ST-10-03|Space testing|Test|European standard for qualification, acceptance and protoflight tests
+SMC-S-016|Tests for launch and space vehicles|Test|American space test standard with margins and durations
+MIL-STD-883|Test methods for microcircuits|Electronics|Screening of integrated circuits
+MIL-STD-1553B|Command and response data bus|Design|Redundant 1 Mbit/s bus in aircraft and space
+ARINC 429|Civil avionics data bus|Design|One transmitter, several receivers
+DO-178C|Airborne software|Software|Objectives by level A to E
+DO-254|Airborne electronic hardware|Software|Design assurance for FPGA and complex devices
+DO-330|Software tool qualification|Software|Needed if a tool replaces a verification step
+ARP4754B|Development of aircraft and systems|Safety|System level development assurance
+ARP4761A|Safety assessment|Safety|Methods: FHA, FTA, FMEA, common cause
+MIL-STD-882E|System safety|Safety|Hazard severity, probability and risk acceptance
+MIL-STD-1629A|FMECA procedure|Safety|Cancelled, but still named in many contracts
+MIL-HDBK-217F|Reliability prediction|Safety|Old failure rate models, still often requested
+EIA-649C|Configuration management|Management|Principles of identification, control, accounting and audit
+ISO 10007|Configuration management|Management|Short guideline
+ISO/IEC/IEEE 15288|System life cycle processes|Management|Base of modern systems engineering
+ISO 31000|Risk management|Management|Principles and process
+ASME Y14.5|Geometric dimensioning and tolerancing|Design|Language of tolerances on drawings
+IMAP-2023|Indian military airworthiness procedure|Airworthiness|Replaced the DDPMAS framework of 2021
+IMTAR-21|Indian military technical airworthiness requirements|Airworthiness|Technical requirements. Version 2 is published
+CAR 21|Certification of products and parts|Airworthiness|DGCA rules for civil aircraft products
+AFQMS|Approval of firm and quality system|Airworthiness|DGAQA approval for firms with continuing orders
+DPM 2025|Defence Procurement Manual|Procurement|Revenue procurement of the defence services. For tenders after 1 November 2025
+DRDO PM-2025|DRDO Procurement Manual|Procurement|Rules for purchase and development contracts of DRDO
+DAP 2020|Defence Acquisition Procedure|Procurement|Capital acquisition. A 2026 draft exists. No final notification was found on 27 December 2026
+GFR 2017|General Financial Rules|Procurement|Base rules for all government purchases, with later amendments
+SCOMET list|Indian export control list|Export|Category 5 aerospace, category 6 munitions
+ITAR and EAR|American export rules|Export|Can apply to one imported component in your product

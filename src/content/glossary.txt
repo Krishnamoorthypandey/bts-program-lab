@@ -1,0 +1,147 @@
+Acceptance test (AT)|Test on every unit to show that it is built correctly
+ACP|Airworthiness certification plan: which requirements apply and how each is shown
+Advance bank guarantee|Bank guarantee that secures an advance payment
+Allocated baseline|Approved requirements for lower-level items, normally frozen at PDR
+AMC|Annual maintenance contract
+As-built|List of what is really inside one serial number
+As-designed|List of what the released drawings say
+ATP / ATR|Acceptance test procedure / report
+ATE|Automated test equipment
+Baseline|A version that is approved and frozen. Changes need the change process
+BAC|Budget at completion: total planned cost
+BG|Bank guarantee
+BOM|Bill of materials, parts list
+BTP|Build to print: the customer gives the drawings
+BTS|Build to spec: the customer gives the specification, you design
+CAPA|Corrective and preventive action
+CCB|Change control board (or configuration control board)
+CDR|Critical design review: detailed design is ready for manufacture
+CEMILAC|Centre for Military Airworthiness and Certification: approves the design of military airborne items
+CNC / PNC|Contract or price negotiation committee
+CoC|Certificate of conformance
+Compliance matrix|Table with one line for each requirement and your answer
+Concession|Permission to use a part that does not meet the requirement
+CPI|Cost performance index = EV / AC
+Critical path|Longest chain of tasks. It decides the end date
+CSCI|Computer software configuration item
+DAP|Defence Acquisition Procedure, for capital purchases
+DcPP|Development cum production partner of DRDO
+Delta review|Short additional review for open points
+Derating|Using a part below its rated limits to increase its life
+Deviation|Permission before manufacture to build differently for a limited number
+DFMEA / PFMEA|Failure analysis of design / of the manufacturing process
+DGAQA|Directorate General of Aeronautical Quality Assurance
+DGCA|Directorate General of Civil Aviation
+DGQA|Directorate General of Quality Assurance, mainly land systems
+DPM|Defence Procurement Manual, for revenue purchases
+EAC|Estimate at completion: forecast of the total cost
+ECN / ECO|Engineering change notice / order: releases a change
+ECR|Engineering change request
+Effectivity|Serial number or date from which a change is valid
+EIDP|End item data package: documents delivered with the unit
+EM|Engineering model
+EMD|Earnest money deposit, bid security
+EMI / EMC|Electromagnetic interference / compatibility
+EOI|Expression of interest
+ESD|Electrostatic discharge
+ESS|Environmental stress screening: finds workmanship defects
+EV|Earned value: finished work valued at planned cost
+FAI|First article inspection
+FAT|Factory acceptance test
+FIM|Free issue material: customer property in your store
+FIT|Failures in one billion hours
+Float or slack|Days a task can slip without moving the end date
+Flow-down|Passing requirements to lower levels or suppliers
+FM|Flight model
+FMECA|Failure mode, effects and criticality analysis
+FOC|Free of cost
+FOD|Foreign object debris or damage
+FOR destination|Price and risk include transport to the named place
+FRACAS|Failure reporting, analysis and corrective action system
+FRB|Failure review board
+FTA|Fault tree analysis
+Functional baseline|Approved system requirements
+GD&T|Geometric dimensioning and tolerancing
+GeM|Government e-Marketplace
+g rms|Overall level of random vibration
+GTE|Ground test equipment
+HAL|Hindustan Aeronautics Limited
+Hold point|Work stops until the named person releases it
+ICD|Interface control document
+iDEX|Innovations for Defence Excellence: support for start-ups and small firms
+IMAP|Indian Military Airworthiness Procedure
+IMTAR|Indian Military Technical Airworthiness Requirements
+Indenter|Person or group in the customer organisation that needs the item
+IN-SPACe|Body that authorises and promotes private space activity in India
+IPR|Intellectual property rights
+ITAR|American export rules for defence items
+IV&V|Independent verification and validation
+JSS|Joint Services Specification
+L1|Lowest acceptable price in a tender
+LD|Liquidated damages: agreed deduction for late delivery
+LoI|Letter of intent
+LRU|Line replaceable unit: can be changed on the aircraft
+LSP|Limited series production
+Margin of safety|Allowable / (factor of safety × actual) − 1
+MIP|Mandatory inspection point
+MoM|Minutes of meeting
+MRB|Material review board
+MRR|Manufacturing readiness review
+MSME|Micro, small and medium enterprises
+MTBF|Mean time between failures
+NCR|Non-conformance report
+NDA|Non-disclosure agreement
+NDT|Non-destructive testing
+NRE|Non-recurring engineering cost: one-time development cost
+NSIL|NewSpace India Limited, commercial company of the Department of Space
+Obsolescence|A part is no longer made
+Outgassing|Material loses gas in vacuum
+PBG|Performance bank guarantee
+PDR|Preliminary design review: concept accepted
+PFM|Protoflight model
+PMP|Project management plan (also the name of a certificate)
+Product baseline|Released design for manufacture, normally at CDR
+PSD|Power spectral density of random vibration
+PSR|Pre-shipment review
+PV|Planned value
+QAP|Quality assurance plan
+QM|Qualification model
+QT|Qualification test: shows that the design is good
+QTP / QTR|Qualification test procedure / report
+RACI|Responsible, accountable, consulted, informed
+RCMA|Regional Centre for Military Airworthiness, part of CEMILAC
+Red-line|Hand correction on a drawing, signed and temporary
+Regression test|Repeating tests after a correction
+Repair|Part is usable, but does not fully meet the drawing
+Rework|Part fully meets the drawing again
+RFA / RID|Request for action / review item discrepancy
+RFI|Request for information
+RFP / RFQ|Request for proposal / quotation
+RVTM / VCRM|Requirements verification matrix
+SCOMET|Indian export control list
+SDSC-SHAR|Satish Dhawan Space Centre, Sriharikota
+Single point failure|One failure that stops the function
+SOFT|Safety of flight tests: needed before the first flight
+SOW|Statement of work
+Special process|Result cannot be fully checked afterwards, for example welding
+SPI|Schedule performance index = EV / PV
+SRR|System requirements review
+SRU|Shop replaceable unit
+TAA|Technical assistance agreement under ITAR
+Tailoring|Choosing and adapting the parts of a standard that fit
+TBD / TBC|To be defined / to be confirmed
+TCPI|Efficiency needed to finish within the budget
+TDF|Technology Development Fund of DRDO
+ToT|Transfer of technology
+TPM|Technical performance measure
+Traceability|Link from requirement to proof, or from unit to material lot
+TRL|Technology readiness level, 1 to 9
+TRR|Test readiness review
+TVAC|Thermal vacuum test
+Type approval|Approval of the design of an airborne item
+Validation|Did we build the right product for the need?
+Verification|Did we build the product according to the requirement?
+Waiver|Permission after manufacture to accept a non-conforming item
+WBS|Work breakdown structure
+WCA|Worst-case analysis
+Witness point|Customer is invited. Work may continue if nobody comes, if the plan says so
